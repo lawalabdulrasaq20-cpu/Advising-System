@@ -146,7 +146,7 @@ You are free to use, modify, and distribute this project for learning and develo
 
 ## 👨‍💻 Author
 
-** Namlawal Abdulrasaq**
+** Name lawal Abdulrasaq**
 Student / Developer
 
 If you like this project, ⭐ star the repository on GitHub!
